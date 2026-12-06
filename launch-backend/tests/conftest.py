@@ -17,8 +17,8 @@ class TestConfig:
     """Configuration for testing — uses SQLite in memory."""
 
     TESTING = True
-    SECRET_KEY = "test-secret"
-    JWT_SECRET_KEY = "test-secret"
+    SECRET_KEY = "test-secret-key-for-testing-only-32b"
+    JWT_SECRET_KEY = "test-jwt-secret-key-for-testing-32bytes"
     SQLALCHEMY_DATABASE_URI = "sqlite:///:memory:"
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     DEFAULT_PAGE_SIZE = 20
