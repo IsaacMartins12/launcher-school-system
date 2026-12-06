@@ -1,8 +1,11 @@
 # 📚 Complementary Hours Management System
 
+[![CI](https://github.com/IsaacMartins12/launcher-school-system/actions/workflows/ci.yml/badge.svg)](https://github.com/IsaacMartins12/launcher-school-system/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Full-stack system for managing academic extracurricular activities. Students submit certificates, directors approve/reject them, and the system automatically controls limits, weights, and progress tracking.
 
-## � Screenshots
+## 📸 Screenshots
 
 ### Login
 ![Login](docs/assets/login.png)
@@ -13,7 +16,7 @@ Full-stack system for managing academic extracurricular activities. Students sub
 ### Admin Panel
 ![Admin Panel](docs/assets/admin-panel.png)
 
-## �🛠 Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology |
 |-------|-----------|
@@ -60,8 +63,8 @@ Full-stack system for managing academic extracurricular activities. Students sub
 
 ```bash
 # Clone
-git clone https://github.com/IsaacMartins12/Launcher.git
-cd Launcher
+git clone https://github.com/IsaacMartins12/launcher-school-system.git
+cd launcher-school-system
 
 # Configure environment variables
 cp .env.example .env
@@ -191,11 +194,12 @@ docker compose run --rm --no-deps -e PYTHONPATH=/app backend pytest tests/test_a
 | Module | Tests |
 |--------|-------|
 | Auth (login/logout) | 8 |
-| Student (submissions CRUD) | 13 |
-| Admin (review + categories) | 17 |
+| Student (submissions CRUD) | 18 |
+| Admin (review + categories) | 19 |
 | Dashboard (metrics) | 8 |
 | Notifications | 8 |
 | Health check | 2 |
+| **Total** | **63** |
 
 ## 🔒 Security
 
@@ -208,4 +212,4 @@ docker compose run --rm --no-deps -e PYTHONPATH=/app backend pytest tests/test_a
 
 ## 📝 License
 
-MIT
+[MIT](LICENSE)
